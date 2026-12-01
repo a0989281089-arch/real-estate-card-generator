@@ -37,3 +37,8 @@ First template QR repaired using the exact distinct invitation URL supplied by t
 - Added custom, none, and original-template modes; mode preference is saved locally.
 - Custom mode requires a nonempty number. None clears the entire approval label/number (and second-template arrow); original mode leaves each template’s original approval pixels untouched.
 - Invalid generation clears outdated previews/downloads to prevent exporting an old approval selection.
+
+## 2026-12-01 — First template replacement
+- First template now uses the exact uploaded IMG_9839.jpeg (1086×1448), saved as template-1-v2.jpeg.
+- Adjusted listing region, date, advisor details, approval region and QR placement for the new geometry.
+- Original approval mode preserves new template number 9628475913. First community QR uses the previously supplied distinct URL. Second template unchanged.
