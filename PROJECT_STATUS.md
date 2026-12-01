@@ -32,3 +32,8 @@ First template QR repaired using the exact distinct invitation URL supplied by t
 ## 2026-12-01 — Extend per-card limit
 - Added 7, 8, 9 and 10 to the per-card limit selector; original default remains 6.
 - Existing height-based pagination retained, so long records or multiple district headers can cause a page to contain fewer than the selected maximum.
+
+## 2026-12-01 — Optional approval number modes
+- Added custom, none, and original-template modes; mode preference is saved locally.
+- Custom mode requires a nonempty number. None clears the entire approval label/number (and second-template arrow); original mode leaves each template’s original approval pixels untouched.
+- Invalid generation clears outdated previews/downloads to prevent exporting an old approval selection.
