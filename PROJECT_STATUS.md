@@ -21,5 +21,10 @@ First template QR repaired using the exact distinct invitation URL supplied by t
 - No JavaScript console errors during initial rendering tests.
 - PNG download controls exercised, but the cloud browser download event timed out and direct data-URL download was rejected by browser policy. Actual completed downloads and browser multiple-download permission behavior remain unverified. Do not claim those passed.
 
-## Final checks pending
-Confirm repaired QR renders on the live page and final Render deployment is live. Do not replace either QR with the other community URL.
+## Final production verification
+- Application commit 2a6b55b646a66095f5e8df83602b1b88d66f5341 was live in Render deployment dep-dc767eutlv9c73f3vavg.
+- Both distinct QR Codes were successfully decoded from screenshots of the actual generated cards on the live site and exactly matched their respective invitation URLs.
+- Long-title two-line wrapping and five-digit grouped prices were visually checked on both live templates.
+- Temporary public QA page removed; reusable viewport fixture retained under tests/ (not published).
+- Remaining limitation: completed PNG downloads cannot be verified in the cloud browser due to its inline-data download policy. No physical iPhone/Android validation performed.
+
