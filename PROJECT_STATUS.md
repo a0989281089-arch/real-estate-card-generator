@@ -28,3 +28,7 @@ First template QR repaired using the exact distinct invitation URL supplied by t
 - Temporary public QA page removed; reusable viewport fixture retained under tests/ (not published).
 - Remaining limitation: completed PNG downloads cannot be verified in the cloud browser due to its inline-data download policy. No physical iPhone/Android validation performed.
 
+
+## 2026-12-01 — Extend per-card limit
+- Added 7, 8, 9 and 10 to the per-card limit selector; original default remains 6.
+- Existing height-based pagination retained, so long records or multiple district headers can cause a page to contain fewer than the selected maximum.
