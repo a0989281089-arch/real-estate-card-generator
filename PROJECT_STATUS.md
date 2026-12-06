@@ -48,3 +48,8 @@ First template QR repaired using the exact distinct invitation URL supplied by t
 - Restore the original template's circular community badge in the generated QR center.
 - Added a Q-error-correction QR base for the same LINE community invitation path. Tracking-only UTM parameters are omitted to reduce QR density and preserve scanning with the badge.
 - Rendered both templates with 18 listings using the canvas drawing functions; ZXing decoded all six exported PNGs to their respective community links. Second template untouched.
+
+## 2026-12-06 — More listings and standalone notes
+- Added 12/15/20 listing limits with compact spacing; 4–10 layouts and default remain unchanged. Height-aware pagination still prevents overflow.
+- Standalone parenthetical or upward-arrow notes append to the preceding valid listing. District boundaries and invalid lines reset the association; unmatched notes remain visible errors.
+- Validation: node tests/parse.cjs; both templates rendered 80 annotated listings into four 20-record cards without omissions or vertical overflow.
