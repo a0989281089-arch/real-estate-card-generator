@@ -42,3 +42,9 @@ First template QR repaired using the exact distinct invitation URL supplied by t
 - First template now uses the exact uploaded IMG_9839.jpeg (1086×1448), saved as template-1-v2.jpeg.
 - Adjusted listing region, date, advisor details, approval region and QR placement for the new geometry.
 - Original approval mode preserves new template number 9628475913. First community QR uses the previously supplied distinct URL. Second template unchanged.
+
+## 2026-12-06 — Restore first-template branding
+- Repaint the centered three-line watermark after clearing old listings, with visible contrast and explicit alignment; it remains behind listing text.
+- Restore the original template's circular community badge in the generated QR center.
+- Added a Q-error-correction QR base for the same LINE community invitation path. Tracking-only UTM parameters are omitted to reduce QR density and preserve scanning with the badge.
+- Rendered both templates with 18 listings using the canvas drawing functions; ZXing decoded all six exported PNGs to their respective community links. Second template untouched.
