@@ -8,7 +8,7 @@ const parse = context.parse;
 const result = parse('📍西屯區\n【社區】３房平車，１，２９８萬\n（↑多戶可選）\n( 可預約看屋 )\n📍南區\n兩房 888萬\n↑另有樓層可選');
 assert.equal(result.errors.length, 0);
 assert.equal(result.rows.length, 2);
-assert.equal(result.rows[0].title, '社區3房平車（多戶可選）（可預約看屋）');
+assert.equal(result.rows[0].title, '【社區】3房平車（多戶可選）（可預約看屋）');
 assert.equal(result.rows[0].price, '1298萬');
 assert.equal(result.rows[1].title, '兩房（另有樓層可選）');
 assert.equal(parse('📍北區\n（↑多戶可選）').errors.length, 1);

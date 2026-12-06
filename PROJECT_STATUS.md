@@ -58,3 +58,9 @@ First template QR repaired using the exact distinct invitation URL supplied by t
 - Expanded the square QR from 194 to 208 px within the existing white panel, retaining its required quiet zone.
 - Enlarged the original community badge from 44×46 to 56×58 px and centered it on the QR.
 - ZXing decoded all three first-template sample PNGs to the same community URL after resizing.
+
+## 2026-12-06 — Latest supplied reference as primary template
+- First template follows the supplied reference proportions using the existing public template-1-v2.jpeg asset; the newly uploaded original is not published.
+- Default is 8 listings, matching reference header height, generous row spacing, bracketed property names, unpadded month/day and underlined contact phone. 12/15/20 options remain available; second-template drawing geometry unchanged.
+- Background watermark has a subdued outline. QR badge is larger (70×72 px) while preserving the same community URL and successful decoding.
+- Validation: parser regressions; 8 reference properties on one card; all 80 annotated records retained in both templates at 20/card without overflow; first-template QR decoded on three sample cards.
