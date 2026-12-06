@@ -53,3 +53,8 @@ First template QR repaired using the exact distinct invitation URL supplied by t
 - Added 12/15/20 listing limits with compact spacing; 4–10 layouts and default remain unchanged. Height-aware pagination still prevents overflow.
 - Standalone parenthetical or upward-arrow notes append to the preceding valid listing. District boundaries and invalid lines reset the association; unmatched notes remain visible errors.
 - Validation: node tests/parse.cjs; both templates rendered 80 annotated listings into four 20-record cards without omissions or vertical overflow.
+
+## 2026-12-06 — Larger first-template QR and badge
+- Expanded the square QR from 194 to 208 px within the existing white panel, retaining its required quiet zone.
+- Enlarged the original community badge from 44×46 to 56×58 px and centered it on the QR.
+- ZXing decoded all three first-template sample PNGs to the same community URL after resizing.

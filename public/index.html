@@ -74,11 +74,11 @@ c.save();let im=imgs[style];if(style===0){
 }else{c.globalAlpha=.055;c.drawImage(im,706,30,290,290,230,520,630,630)}c.restore();
 if(style===0){
   // Keep the repaired community URL; restore only the badge from the original template.
-  c.save();c.imageSmoothingEnabled=false;c.drawImage(qr1,49,1235,194,194);c.restore();
-  c.save();c.beginPath();c.ellipse(146,1332,23,24,0,0,Math.PI*2);c.clip();
-  c.fillStyle='#fff';c.fillRect(123,1308,46,48);
+  c.save();c.imageSmoothingEnabled=false;c.drawImage(qr1,43,1228,208,208);c.restore();
+  c.save();c.beginPath();c.ellipse(147,1332,29,30,0,0,Math.PI*2);c.clip();
+  c.fillStyle='#fff';c.fillRect(118,1302,58,60);
   c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
-  c.drawImage(im,106,1290,85,91,124,1309,44,46);c.restore();
+  c.drawImage(im,106,1290,85,91,119,1303,56,58);c.restore();
 }}
 function draw(c,rows,k){background(c,k);let date=$('date').value.slice(5).replace('-','/');if(style===0){round(c,962,213,79,53,7,'#f3f3f3');txt(c,date,1001,240,'#171717',30,'center')}else{txt(c,date,982,379,'#080808',34,'right',500)}let y=k.top,prev='';for(let r of rows){let m=measure(c,r,k,prev);if(r.area!==prev){round(c,k.x,y,style===0?278:248,k.headH-3,style===0?15:17,style===0?'#eff3d9':'#ffffff',style===1?'#101010':null);txt(c,r.area,k.x+(style===0?139:124),y+(k.headH-3)/2,style===0?'#093d34':'#050505',k.head,'center');y+=k.headH+k.space}for(let i=0;i<m.lines.length;i++)txt(c,m.lines[i],k.x+10,y+k.line/2+i*k.line,k.fg,k.fs);txt(c,r.price,k.right,y+k.line/2,k.price,k.ps,'right');y+=m.lines.length*k.line;prev=r.area}let n=$('name').value.trim(),p=$('phone').value.trim();if(style===0){round(c,451,1081,425,106,9,'#fff5df');txt(c,'不動產專業顧問 / '+n,663,1106,'#073d34',30,'center');txt(c,p,663,1159,'#e60000',48,'center')}else{round(c,320,1220,646,73,7,'#d60000');txt(c,'專員：'+n+' '+p,643,1256,'#fff',43,'center')}drawApproval(c)}
 function drawApproval(c){const mode=$('approval-mode').value;if(mode==='original')return;const a=$('approval').value.trim();if(style===0){c.fillStyle='#3db4a7';c.fillRect(897,1427,182,21);if(mode==='custom')txt(c,'核可編號：'+a,1074,1437,'#111',14,'right')}else{c.fillStyle='#fff';c.fillRect(mode==='none'?197:243,1434,mode==='none'?821:775,40);if(mode==='custom')txt(c,'核准編號：'+a,251,1454,'#111',25,'left',600)}}
